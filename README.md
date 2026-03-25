@@ -10,6 +10,8 @@ VisitorSim launches a real browser, navigates your site autonomously, and emits 
 pnpm cli -- https://example.com
 ```
 
+Try `broken.wallbaum.dev`, our example for bad UX.
+
 ## Install
 
 ```sh
